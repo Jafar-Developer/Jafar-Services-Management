@@ -1,5 +1,5 @@
 # Jafar-Services-Management
-A lightweight tool to efficiently and rapidly manage and repair Windows services.
+A lightweight MVP tool to efficiently manage, inspect, and repair Windows services.
 
 <div align="center">
 
@@ -9,13 +9,16 @@ A lightweight tool to efficiently and rapidly manage and repair Windows services
 
 </div>
 
-I am Jafar from Iraq, 14 years old. I am passionate about operating systems, specifically Windows internals and architecture. My main focus is on system maintenance and troubleshooting, and I develop specialized maintenance tools using C# to deliver fast and efficient software solutions. Developing this project took 154 days of continuous work and intensive research.
+**Jafar Services Management (JSM)** is a Windows utility built with C#, .NET 10 (ReadyToRun), CsWin32/Win32 API, and WinForms, designed for practical Windows service management and maintenance.
 
-The Jafar Services Management (JSM) project is a tool designed to manage Windows services smoothly while offering advanced maintenance solutions. Built on .NET 10 and compiled using ReadyToRun (R2R) technology, it ensures high performance and fast execution. 
+### Key Features (v1.0.0.0 MVP)
+- **Service Management & Safety:** Manage services with a right-click context menu, a details view, protection against modifying critical system services, and exporting service names to a file.
+- **Separate Properties Window:** Inspect service properties and states in a dedicated window.
+- **Orphan Services Manager:** Detect services pointing to missing binaries/DLLs with repair and delete options.
+- **Auto & Delayed Auto Services Manager:** Scan automatic and delayed-start services asynchronously with progress feedback.
 
-The tool features two primary capabilities:
-- **Orphan Services Detector:** Cleans up leftover service remnants in the system.
-- **Automatic Services Analyzer:** Examines services that start automatically (invoked by the Service Control Manager in user mode before the lock screen appears).
+### About the Developer
+I am Jafar, 14 years old, focused on Windows internals, system maintenance, and troubleshooting with C#. This MVP release follows 154 days of continuous work, research, and hands-on testing.
 
 ## 🔒 Security & Verification 
 
